@@ -1,4 +1,4 @@
-##Welcome to the generator wiki!
+# Welcome to the generator wiki!
 
 You will find a short description of the page and the expected project in the files. 
 
